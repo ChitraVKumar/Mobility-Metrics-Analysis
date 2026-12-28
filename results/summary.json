@@ -1,0 +1,11 @@
+{
+  "best_model": "Gradient boosting",
+  "test_hours": 8760,
+  "working_days_tested": 249,
+  "average_bikes_needed": 408.9,
+  "bikes_for_80_percent": {
+    "Same number everywhere": null,
+    "In proportion to departures": 575,
+    "By chance of use": 475
+  }
+}

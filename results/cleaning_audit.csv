@@ -1,0 +1,7 @@
+outcome,rides,pct_of_raw
+kept,3018707,98.8880
+missing station,9899,0.3240
+outside the two cities,9056,0.2970
+shorter than 1 minute,8466,0.2770
+longer than 3 hours,6476,0.2120
+duplicate ride id,42,0.0010

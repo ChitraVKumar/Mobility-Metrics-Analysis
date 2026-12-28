@@ -1,0 +1,145 @@
+month,city,rider_type,rides
+2023-12,Hoboken,casual,7383
+2023-12,Hoboken,member,19846
+2023-12,Jersey City,casual,5010
+2023-12,Jersey City,member,24741
+2024-01,Hoboken,casual,4693
+2024-01,Hoboken,member,18735
+2024-01,Jersey City,casual,3038
+2024-01,Jersey City,member,22600
+2024-02,Hoboken,casual,5247
+2024-02,Hoboken,member,20282
+2024-02,Jersey City,casual,3498
+2024-02,Jersey City,member,25119
+2024-03,Hoboken,casual,7341
+2024-03,Hoboken,member,22621
+2024-03,Jersey City,casual,5982
+2024-03,Jersey City,member,27913
+2024-04,Hoboken,casual,9909
+2024-04,Hoboken,member,26050
+2024-04,Jersey City,casual,8662
+2024-04,Jersey City,member,32445
+2024-05,Hoboken,casual,12952
+2024-05,Hoboken,member,29820
+2024-05,Jersey City,casual,11548
+2024-05,Jersey City,member,40444
+2024-06,Hoboken,casual,16872
+2024-06,Hoboken,member,33620
+2024-06,Jersey City,casual,14966
+2024-06,Jersey City,member,44533
+2024-07,Hoboken,casual,17281
+2024-07,Hoboken,member,33412
+2024-07,Jersey City,casual,14576
+2024-07,Jersey City,member,46221
+2024-08,Hoboken,casual,15208
+2024-08,Hoboken,member,32518
+2024-08,Jersey City,casual,13233
+2024-08,Jersey City,member,44646
+2024-09,Hoboken,casual,16651
+2024-09,Hoboken,member,38569
+2024-09,Jersey City,casual,13307
+2024-09,Jersey City,member,46317
+2024-10,Hoboken,casual,16101
+2024-10,Hoboken,member,41587
+2024-10,Jersey City,casual,12284
+2024-10,Jersey City,member,47592
+2024-11,Hoboken,casual,10368
+2024-11,Hoboken,member,30634
+2024-11,Jersey City,casual,7709
+2024-11,Jersey City,member,36033
+2024-12,Hoboken,casual,5437
+2024-12,Hoboken,member,20933
+2024-12,Jersey City,casual,4124
+2024-12,Jersey City,member,23985
+2025-01,Hoboken,casual,3896
+2025-01,Hoboken,member,20192
+2025-01,Jersey City,casual,2788
+2025-01,Jersey City,member,23442
+2025-02,Hoboken,casual,2984
+2025-02,Hoboken,member,16156
+2025-02,Jersey City,casual,2877
+2025-02,Jersey City,member,22988
+2025-03,Hoboken,casual,7328
+2025-03,Hoboken,member,26676
+2025-03,Jersey City,casual,6039
+2025-03,Jersey City,member,32841
+2025-04,Hoboken,casual,8880
+2025-04,Hoboken,member,28529
+2025-04,Jersey City,casual,8351
+2025-04,Jersey City,member,35215
+2025-05,Hoboken,casual,11765
+2025-05,Hoboken,member,30353
+2025-05,Jersey City,casual,11327
+2025-05,Jersey City,member,39044
+2025-06,Hoboken,casual,11973
+2025-06,Hoboken,member,31524
+2025-06,Jersey City,casual,12072
+2025-06,Jersey City,member,40725
+2025-07,Hoboken,casual,13925
+2025-07,Hoboken,member,33304
+2025-07,Jersey City,casual,13940
+2025-07,Jersey City,member,45657
+2025-08,Hoboken,casual,13953
+2025-08,Hoboken,member,31968
+2025-08,Jersey City,casual,14606
+2025-08,Jersey City,member,46967
+2025-09,Hoboken,casual,13695
+2025-09,Hoboken,member,37914
+2025-09,Jersey City,casual,14253
+2025-09,Jersey City,member,49106
+2025-10,Hoboken,casual,11867
+2025-10,Hoboken,member,35912
+2025-10,Jersey City,casual,11261
+2025-10,Jersey City,member,44010
+2025-11,Hoboken,casual,7424
+2025-11,Hoboken,member,27529
+2025-11,Jersey City,casual,7049
+2025-11,Jersey City,member,33896
+2025-12,Hoboken,casual,4038
+2025-12,Hoboken,member,18637
+2025-12,Jersey City,casual,3467
+2025-12,Jersey City,member,21461
+2026-01,Hoboken,casual,2819
+2026-01,Hoboken,member,15473
+2026-01,Jersey City,casual,2483
+2026-01,Jersey City,member,18191
+2026-02,Hoboken,casual,1792
+2026-02,Hoboken,member,10236
+2026-02,Jersey City,casual,1662
+2026-02,Jersey City,member,11572
+2026-03,Hoboken,casual,5848
+2026-03,Hoboken,member,22555
+2026-03,Jersey City,casual,5941
+2026-03,Jersey City,member,27287
+2026-04,Hoboken,casual,8731
+2026-04,Hoboken,member,28066
+2026-04,Jersey City,casual,8983
+2026-04,Jersey City,member,35650
+2026-05,Hoboken,casual,11369
+2026-05,Hoboken,member,30585
+2026-05,Jersey City,casual,12179
+2026-05,Jersey City,member,40458
+2026-06,Hoboken,casual,14430
+2026-06,Hoboken,member,33546
+2026-06,Jersey City,casual,15661
+2026-06,Jersey City,member,45314
+2026-07,Hoboken,casual,14515
+2026-07,Hoboken,member,33342
+2026-07,Jersey City,casual,15469
+2026-07,Jersey City,member,45039
+2026-08,Hoboken,casual,15195
+2026-08,Hoboken,member,33124
+2026-08,Jersey City,casual,15720
+2026-08,Jersey City,member,46456
+2026-09,Hoboken,casual,13927
+2026-09,Hoboken,member,34676
+2026-09,Jersey City,casual,13668
+2026-09,Jersey City,member,43639
+2026-10,Hoboken,casual,14675
+2026-10,Hoboken,member,38302
+2026-10,Jersey City,casual,13307
+2026-10,Jersey City,member,44371
+2026-11,Hoboken,casual,10340
+2026-11,Hoboken,member,29699
+2026-11,Jersey City,casual,9342
+2026-11,Jersey City,member,34670

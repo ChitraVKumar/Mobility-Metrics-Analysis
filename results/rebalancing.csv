@@ -1,0 +1,82 @@
+bikes,plan,coverage
+50,Same number everywhere,0.0877
+50,In proportion to departures,0.1005
+50,By chance of use,0.1158
+75,Same number everywhere,0.1375
+75,In proportion to departures,0.1469
+75,By chance of use,0.1722
+100,Same number everywhere,0.1696
+100,In proportion to departures,0.1936
+100,By chance of use,0.2270
+125,Same number everywhere,0.2059
+125,In proportion to departures,0.2359
+125,By chance of use,0.2806
+150,Same number everywhere,0.2400
+150,In proportion to departures,0.2813
+150,By chance of use,0.3325
+175,Same number everywhere,0.2830
+175,In proportion to departures,0.3239
+175,By chance of use,0.3828
+200,Same number everywhere,0.3108
+200,In proportion to departures,0.3640
+200,By chance of use,0.4316
+225,Same number everywhere,0.3284
+225,In proportion to departures,0.4035
+225,By chance of use,0.4782
+250,Same number everywhere,0.3642
+250,In proportion to departures,0.4415
+250,By chance of use,0.5230
+275,Same number everywhere,0.3976
+275,In proportion to departures,0.4781
+275,By chance of use,0.5653
+300,Same number everywhere,0.4246
+300,In proportion to departures,0.5135
+300,By chance of use,0.6058
+325,Same number everywhere,0.4358
+325,In proportion to departures,0.5478
+325,By chance of use,0.6436
+350,Same number everywhere,0.4699
+350,In proportion to departures,0.5801
+350,By chance of use,0.6793
+375,Same number everywhere,0.4944
+375,In proportion to departures,0.6110
+375,By chance of use,0.7124
+400,Same number everywhere,0.5229
+400,In proportion to departures,0.6403
+400,By chance of use,0.7435
+425,Same number everywhere,0.5333
+425,In proportion to departures,0.6678
+425,By chance of use,0.7719
+450,Same number everywhere,0.5558
+450,In proportion to departures,0.6942
+450,By chance of use,0.7984
+475,Same number everywhere,0.5780
+475,In proportion to departures,0.7179
+475,By chance of use,0.8224
+500,Same number everywhere,0.6042
+500,In proportion to departures,0.7422
+500,By chance of use,0.8441
+525,Same number everywhere,0.6184
+525,In proportion to departures,0.7643
+525,By chance of use,0.8637
+550,Same number everywhere,0.6287
+550,In proportion to departures,0.7845
+550,By chance of use,0.8818
+575,Same number everywhere,0.6515
+575,In proportion to departures,0.8035
+575,By chance of use,0.8979
+600,Same number everywhere,0.6730
+600,In proportion to departures,0.8219
+600,By chance of use,0.9123
+625,Same number everywhere,0.6896
+625,In proportion to departures,0.8380
+625,By chance of use,0.9249
+650,Same number everywhere,0.6957
+650,In proportion to departures,0.8534
+650,By chance of use,0.9362
+675,Same number everywhere,0.7174
+675,In proportion to departures,0.8676
+675,By chance of use,0.9460
+700,Same number everywhere,0.7334
+700,In proportion to departures,0.8805
+700,By chance of use,0.9547

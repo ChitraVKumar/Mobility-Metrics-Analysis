@@ -1,0 +1,5 @@
+model,mae,rmse,r2,wape
+Same hour last week,32.9066,53.7406,0.7146,0.2948
+Average of last 4 weeks,28.4212,45.4192,0.7961,0.2546
+"Gradient boosting, no weather",23.8343,38.7858,0.8513,0.2135
+"Gradient boosting, with weather",19.5394,30.5479,0.9078,0.1750

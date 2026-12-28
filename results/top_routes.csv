@@ -1,0 +1,21 @@
+route_rank,from_station,to_station,rides,median_minutes,cumulative_share
+1,McGinley Square,Bergen Ave & Sip Ave,4700,2.9522,0.0050
+2,Bergen Ave & Sip Ave,McGinley Square,3949,3.0385,0.0092
+3,Grove St PATH,Marin Light Rail,3752,3.5743,0.0132
+4,Hoboken Terminal - Hudson St & Hudson Pl,Hoboken Ave at Monmouth St,3702,6.1137,0.0171
+5,Marin Light Rail,Grove St PATH,3075,3.1789,0.0204
+6,Grove St PATH,Pacific Ave & Communipaw Ave,2881,8.1985,0.0234
+7,Brunswick St,Grove St PATH,2827,4.4136,0.0264
+8,Grove St PATH,Liberty Light Rail,2808,7.3973,0.0294
+9,Grove St PATH,JC Medical Center,2731,4.0400,0.0323
+10,Liberty Light Rail,Grove St PATH,2665,6.7328,0.0351
+11,Hoboken Ave at Monmouth St,Hoboken Terminal - Hudson St & Hudson Pl,2622,5.9664,0.0379
+12,Hoboken Terminal - Hudson St & Hudson Pl,Southwest Park - Jackson St & Observer Hwy,2499,4.1938,0.0406
+13,Fairmount Ave,Bergen Ave & Sip Ave,2491,4.2972,0.0432
+14,Hamilton Park,Grove St PATH,2477,4.6143,0.0458
+15,Pacific Ave & Communipaw Ave,Grove St PATH,2432,7.4522,0.0484
+16,12 St & Sinatra Dr N,South Waterfront Walkway - Sinatra Dr & 1 St,2409,6.2357,0.0510
+17,Bergen Ave & Sip Ave,Bergen Ave,2402,5.2656,0.0535
+18,Grove St PATH,Brunswick St,2337,4.5201,0.0560
+19,JC Medical Center,Grove St PATH,2321,3.7284,0.0585
+20,Bergen Ave,Bergen Ave & Sip Ave,2294,4.7842,0.0609

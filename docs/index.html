@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mobility metrics: bike-share demand in Jersey City and Hoboken</title>
+  <meta name="description" content="Three years of bike-share rides: when and where people ride, a day-ahead forecast, and where to leave bikes before the morning peak.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Bike-share demand in Jersey City and Hoboken</h1>
+    <p>3.02 million rides from December 2023 to November 2026. See when and where people ride, how well demand can be forecast a day ahead, and where to leave bikes before the morning peak.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="demand-title">
+      <h2 id="demand-title">When and where people ride</h2>
+      <form class="filters" id="filters">
+        <label>Period
+          <select name="year">
+            <option value="">All three years</option>
+            <option value="1">Dec 2023 to Nov 2024</option>
+            <option value="2">Dec 2024 to Nov 2025</option>
+            <option value="3">Dec 2025 to Nov 2026</option>
+          </select>
+        </label>
+        <label>Starting city
+          <select name="city">
+            <option value="">Both cities</option>
+            <option>Jersey City</option>
+            <option>Hoboken</option>
+          </select>
+        </label>
+        <label>Rider
+          <select name="rider">
+            <option value="">All riders</option>
+            <option value="member">Members</option>
+            <option value="casual">Casual riders</option>
+          </select>
+        </label>
+      </form>
+
+      <dl class="tiles" id="tiles" aria-live="polite"></dl>
+
+      <div class="grid">
+        <figure class="card wide">
+          <figcaption>Rides per month</figcaption>
+          <div id="monthly"></div>
+          <details><summary>Show as table</summary><div class="table" id="monthly-table"></div></details>
+        </figure>
+        <figure class="card">
+          <figcaption>Average rides by weekday and hour</figcaption>
+          <div id="heatmap"></div>
+          <div class="scale" id="heatmap-scale"></div>
+          <details><summary>Show as table</summary><div class="table" id="heatmap-table"></div></details>
+        </figure>
+        <figure class="card">
+          <figcaption>Ten busiest routes</figcaption>
+          <div id="routes"></div>
+        </figure>
+        <figure class="card wide">
+          <figcaption>Stations by position and morning role</figcaption>
+          <p class="note">Dot size shows departures for the filters above. The role comes from the latest year: bikes leave a morning origin and collect at a morning destination.</p>
+          <ul class="legend">
+            <li><span class="dot s1"></span>Morning origin</li>
+            <li><span class="dot s2"></span>Morning destination</li>
+          </ul>
+          <div id="map"></div>
+          <details><summary>Show as table</summary><div class="table" id="map-table"></div></details>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="forecast-title">
+      <h2 id="forecast-title">Forecasting tomorrow, hour by hour</h2>
+      <p>The model learned from the first two years only. Each line below was predicted at the midnight before, for a year the model had never seen, without using any weather information.</p>
+      <div class="filters">
+        <button type="button" id="week-back">Previous week</button>
+        <label>Week starting <input type="date" id="week"></label>
+        <button type="button" id="week-next">Next week</button>
+      </div>
+      <div class="grid">
+        <figure class="card wide">
+          <figcaption id="week-title"></figcaption>
+          <ul class="legend">
+            <li><span class="key s1"></span>Actual rides</li>
+            <li><span class="key s2"></span>Forecast</li>
+          </ul>
+          <div id="forecast"></div>
+          <details><summary>Show as table</summary><div class="table" id="forecast-table"></div></details>
+        </figure>
+        <figure class="card wide">
+          <figcaption>Error over the whole held-out year</figcaption>
+          <div class="table open" id="scores"></div>
+          <p class="note">Error share is the total miss divided by total rides. The last row uses the weather that actually happened, so it shows roughly what a perfect weather forecast would add.</p>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="plan-title">
+      <h2 id="plan-title">Placing bikes before the morning peak</h2>
+      <p>With a limited number of bikes to place by 05:00, how much of the morning need would each plan have covered? Tested on 249 working days, with each plan using only the 40 working days before.</p>
+      <div class="filters">
+        <label class="slider">Bikes to place: <output id="bikes-out"></output>
+          <input type="range" id="bikes" min="50" max="700" step="25" value="400">
+        </label>
+      </div>
+      <figure class="card">
+        <figcaption>Share of morning need covered</figcaption>
+        <div id="plans" aria-live="polite"></div>
+        <p class="note">This is a simulation on rides that took place. Riders who found an empty station are not in the data, and dock space is not limited here.</p>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>Rides: <a href="https://citibikenyc.com/system-data">Citi Bike system data</a>. Weather: NOAA, Newark Airport station. This is an independent project and is not affiliated with or endorsed by the operator.</p>
+    <p><a href="https://github.com/ChitraVKumar/Mobility-Metrics-Analysis">Code, method and report</a></p>
+  </footer>
+
+  <div id="tooltip" role="status" hidden></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
